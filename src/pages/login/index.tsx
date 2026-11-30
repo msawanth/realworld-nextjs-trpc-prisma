@@ -72,7 +72,6 @@ const Login: NextPage = () => {
                   name="email"
                   placeholder="Email"
                   disabled={isLoading}
-                  data-testid="input-email"
                 />
               </fieldset>
               <fieldset className="form-group">
@@ -82,10 +81,9 @@ const Login: NextPage = () => {
                   name="password"
                   placeholder="Password"
                   disabled={isLoading}
-                  data-testid="input-password"
                 />
               </fieldset>
-              <button className="btn btn-lg btn-primary pull-xs-right" data-testid="btn-submit">
+              <button className="btn btn-lg btn-primary pull-xs-right">
                 Sign in
               </button>
             </form>

@@ -92,7 +92,7 @@ export const ArticleListTabs: FunctionComponent<Props> = ({
       <div className={toggleClassName}>
         <ul className="nav nav-pills outline-active">
           {(finalTags.filter(Boolean) as Array<ArticleType>).map(feedType => (
-            <li key={feedType} className="nav-item" data-testid={`feed-type-${feedType}`}>
+            <li key={feedType} className="nav-item">
               <QueryLink
                 className={`nav-link ${feedType === selectedFeedType ? 'active' : ''}`}
                 query={{ feedType }}
